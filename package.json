@@ -1,0 +1,20 @@
+{
+  "name": "project-repo-template",
+  "private": true,
+  "packageManager": "pnpm@12.25.1",
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "^26.14.0",
+      "onFail": "download"
+    }
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "check": "turbo run lint typecheck test"
+  },
+  "devDependencies": {
+    "turbo": "^2.11.13"
+  }
+}
